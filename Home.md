@@ -11,5 +11,5 @@ y pongale estre fragmento al inicio: http://htmlpreview.github.com/?
 Al final la dirección va quedar como:
 http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-de-algebra-de-bloques-JECAMO/blob/master/ALGEBRA%20DE%20BLOQUES.htm
 
-## [Amplificador operacional como generador de sistemas](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81lgebra-de-Bloques)
+## [Amplificador operacional como generador de sistemas](https://github.com/SignalsSystemsCookBook/Systems/wiki/Amplificador-operacional-como-generador-de-sistemas)
 [Responder tarea](https://classroom.github.com/a/H7EV9AQN)
