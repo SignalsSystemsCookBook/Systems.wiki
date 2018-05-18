@@ -1,0 +1,1 @@
+# Amplificador operacional como generador de sistemas
