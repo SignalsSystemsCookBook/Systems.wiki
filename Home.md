@@ -1,0 +1,15 @@
+# Bienvenidos a la página del Curso de Análisis de Sistemas
+
+[Instructivo para subir tareas ¿Cómo subir archivos hacia un repositorio de GitHub ClassRoom?](https://youtu.be/59hYHSVkB5A)
+
+## ¿Cómo ver los archivos HTML?
+
+En el explorador, use la dirección del archivo, ejemplo:
+https://github.com/ControlCookBook/introduccion-de-algebra-de-bloques-JECAMO/blob/master/ALGEBRA%20DE%20BLOQUES.htm
+y pongale estre fragmento al inicio: http://htmlpreview.github.com/?
+
+Al final la dirección va quedar como:
+http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-de-algebra-de-bloques-JECAMO/blob/master/ALGEBRA%20DE%20BLOQUES.htm
+
+## [Amplificador operacional como generador de sistemas](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81lgebra-de-Bloques)
+[Responder tarea](https://classroom.github.com/a/H7EV9AQN)
