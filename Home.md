@@ -13,3 +13,7 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 
 ## [Amplificador operacional como generador de sistemas](https://github.com/SignalsSystemsCookBook/Systems/wiki/Amplificador-operacional-como-generador-de-sistemas)
 [Responder tarea](https://classroom.github.com/a/Xp1rTmK6)
+
+## [Sistemas lineales y sus respuestas ante señales básicas](https://github.com/SignalsSystemsCookBook/Systems/wiki/Amplificador-operacional-como-generador-de-sistemas)
+[Responder tarea](https://classroom.github.com/a/m5AxgCGa)
+
