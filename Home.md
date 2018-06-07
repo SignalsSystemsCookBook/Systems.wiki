@@ -17,3 +17,7 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 ## [Sistemas lineales y sus respuestas ante señales básicas](https://github.com/SignalsSystemsCookBook/Systems/wiki/Sistemas-lineales-y-sus-respuestas-ante-se%C3%B1ales-b%C3%A1sicas)
 [Responder tarea](https://classroom.github.com/a/m5AxgCGa)
 
+
+## [Análisis de circuitos eléctricos y sus respuestas ante entradas básicas](https://github.com/SignalsSystemsCookBook/Systems/wiki/Sistemas-lineales-y-sus-respuestas-ante-se%C3%B1ales-b%C3%A1sicas)
+[Responder tarea](https://classroom.github.com/a/JgBJrPKl)
+
