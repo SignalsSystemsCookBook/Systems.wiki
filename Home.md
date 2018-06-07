@@ -18,6 +18,6 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 [Responder tarea](https://classroom.github.com/a/m5AxgCGa)
 
 
-## [Análisis de circuitos eléctricos y sus respuestas ante entradas básicas](https://github.com/SignalsSystemsCookBook/Systems/wiki/Sistemas-lineales-y-sus-respuestas-ante-se%C3%B1ales-b%C3%A1sicas)
+## [Análisis de circuitos eléctricos y sus respuestas ante entradas básicas](https://github.com/SignalsSystemsCookBook/Systems/wiki/An%C3%A1lisis-de-circuitos-el%C3%A9ctricos-y-sus-respuestas-ante-entradas-b%C3%A1sicas)
 [Responder tarea](https://classroom.github.com/a/JgBJrPKl)
 
