@@ -27,3 +27,5 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 [Responder tarea](https://classroom.github.com/a/SQscKru2)
 
 
+## [Variables de estado para sistemas físicos](https://github.com/SignalsSystemsCookBook/Systems/wiki/Tensi%C3%B3n-en-los-componentes-de-RLC-y-respuestas-ante-entradas-b%C3%A1sicas)
+[Responder tarea](https://classroom.github.com/a/pKVwrzwu)
