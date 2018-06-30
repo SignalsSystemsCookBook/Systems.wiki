@@ -1,0 +1,1 @@
+Variables de estado para un reactor nuclear
