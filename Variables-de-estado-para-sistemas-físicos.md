@@ -1,0 +1,1 @@
+Variables de estado para sistemas físicos
