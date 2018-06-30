@@ -23,7 +23,7 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 
 
 
-## [Tension en los componentes de RLC y respuestas ante entradas básicas](https://github.com/SignalsSystemsCookBook/Systems/wiki/An%C3%A1lisis-de-circuitos-el%C3%A9ctricos-y-sus-respuestas-ante-entradas-b%C3%A1sicas)
+## [Tension en los componentes de RLC y respuestas ante entradas básicas](https://github.com/SignalsSystemsCookBook/Systems/wiki/Tensi%C3%B3n-en-los-componentes-de-RLC-y-respuestas-ante-entradas-b%C3%A1sicas)
 [Responder tarea](https://classroom.github.com/a/SQscKru2)
 
 
