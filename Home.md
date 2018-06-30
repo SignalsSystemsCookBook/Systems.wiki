@@ -32,5 +32,5 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 
 
 
-## [Variables de estado para un reactor nuclear](https://github.com/SignalsSystemsCookBook/Systems/wiki/Variables-de-estado-para-sistemas-f%C3%ADsicos)
+## [Variables de estado para un reactor nuclear](https://github.com/SignalsSystemsCookBook/Systems/wiki/Variables-de-estado-para-un-reactor-nuclear)
 [Responder tarea](https://classroom.github.com/a/gz9H5Y1N)
